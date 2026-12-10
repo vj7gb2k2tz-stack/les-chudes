@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Лес чудес — детская игровая комната в Тюмени</title>
+<meta name="description" content="«Лес чудес» — детская игровая комната и развлекательный центр в Тюмени для детей от 0 до 10 лет. Свободное посещение, аниматоры. ТЦ «Сити Молл» и ТЦ «Кристалл». С 10:00 до 22:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Cormorant+SC:wght@600;700&family=Comfortaa:wght@700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Cormorant+SC:wght@600;700&family=Comfortaa:wght@700&display=swap" rel="stylesheet"></noscript>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EntertainmentBusiness","name":"Лес чудес","description":"Детский развлекательный центр в Тюмени для детей от 0 до 10 лет","address":[{"@type":"PostalAddress","addressLocality":"Тюмень","streetAddress":"ТЦ «Сити Молл», 2 этаж"},{"@type":"PostalAddress","addressLocality":"Тюмень","streetAddress":"ТЦ «Кристалл», 1 этаж"}]}</script>
+<style>
+:root{--ban:url(banner-background.webp);--forest:#2f5a30;--deep:#1f4024;--cream:#f7f0dd;--paper:#fffaf0;--ink:#22352a;--orange:#b8662b;--line:#e4d9b9;--sand:#f1e8cc;--sun:#e9b44c;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--cream:#13201a;--paper:#1b2c23;--ink:#eef3e8;--line:#2c4336;--sand:#1d3027;--forest:#2c6234;--orange:#e0904f;color-scheme:dark}}
+:root[data-theme="dark"]{--cream:#13201a;--paper:#1b2c23;--ink:#eef3e8;--line:#2c4336;--sand:#1d3027;--forest:#2c6234;--orange:#e0904f;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--cream);color:var(--ink);font:800 18px/1.5 Nunito,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:30}
+a{color:var(--forest)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+h1,h2,h3.d,.brand,.big,.lab{font-family:'Cormorant SC',Georgia,'Times New Roman',serif;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(14px, env(safe-area-inset-left)) max(14px, env(safe-area-inset-right));position:relative;z-index:1}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--paper);border-bottom:2px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;min-height:62px}
+.brand{line-height:1;color:var(--forest);text-decoration:none;white-space:nowrap}
+nav{display:flex;flex-direction:column;gap:2px}
+nav a{display:flex;align-items:center;min-height:44px;padding:8px 11px;border-radius:10px;text-decoration:none;color:var(--ink);font-weight:900;white-space:nowrap}
+
+.btn{display:inline-block;background:var(--orange);color:#fff;font:900 1.05rem Nunito,sans-serif;border:2px solid var(--orange);border-radius:14px;padding:12px 26px;text-decoration:none;cursor:pointer}
+@media (hover:hover) and (pointer:fine){.btn:hover{filter:brightness(.94)}}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:#2b2100}
+.btn.alt{background:transparent;color:var(--forest);border-color:var(--forest)}
+.g .btn.alt{color:#fff;border-color:rgba(255,255,255,.7)}
+.btn.sm{padding:8px 16px;font-size:1rem}
+section{position:relative}
+.g{background:var(--forest);color:#fff}
+.sand{background:var(--sand)}
+h2{margin:0 0 32px;color:var(--forest)}
+h2::after{content:"";display:block;width:56px;height:3px;margin-top:10px;border-radius:3px;background:var(--orange)}
+.g h2{color:#fff}
+.banwrap{position:relative;overflow:hidden;height:clamp(190px,30vw,245px);background:var(--sand)}
+@media (min-width:40rem){.banwrap::before{content:"";position:absolute;inset:-24px;background:var(--ban) center/cover;filter:blur(14px)}}
+.banwrap img{position:absolute;left:50%;top:0;transform:translateX(-50%);height:100%;width:auto;max-width:100%;object-fit:cover}
+.hero{text-align:center}
+.hero h1{font-size:clamp(2.3rem,6.5vw,3.9rem);line-height:1.05;margin:0 0 8px;color:#fff}
+.hero .sub{margin:0 0 22px}
+.cta,.pills{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.pills{margin-top:22px;gap:10px}
+.pills span{border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:4px 16px;font-weight:900}
+.card,.pbox,.promo{background:var(--paper);color:var(--ink);border:2px solid var(--line);border-radius:20px;box-shadow:0 2px 10px rgba(31,64,36,.08)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.card{min-width:0;padding:clamp(14px,3vw,22px)}
+.card h3{font:900 1.3rem Nunito,sans-serif;margin:0 0 6px;color:var(--forest)}
+.card p{margin:0}
+.mosaic{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(126px,32vw,185px)}
+.mosaic .tile:nth-child(1){grid-column:span 2}
+.mosaic .tile:nth-child(2){grid-column:span 2}
+.tile{position:relative;border-radius:20px;overflow:hidden;background:#dfe8c8;box-shadow:0 2px 10px rgba(31,64,36,.15)}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.tile .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#3d5a3a;font-weight:900;background:repeating-linear-gradient(45deg,#e5ecd0 0 14px,#eff3df 14px 28px)}
+.lab{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;background:linear-gradient(transparent,rgba(20,45,25,.85));color:#fff;font-size:1.7rem;line-height:1.1}
+.pl{display:grid;gap:16px;align-items:start}
+.phead{padding:12px 22px;font:700 1.6rem 'Cormorant SC',Georgia,serif;text-transform:uppercase;color:var(--forest);background:var(--sand);border-bottom:3px solid var(--line)}
+.pbox{overflow:hidden}
+.prow{display:flex;align-items:center;justify-content:space-between;gap:clamp(8px,2vw,16px);padding:16px clamp(12px,3vw,22px);border-bottom:2px solid var(--line)}
+.prow:last-child{border-bottom:0}
+.prow b{display:block;font-family:'Cormorant SC',Georgia,serif;font-size:1.6rem;line-height:1.1;text-transform:uppercase;color:var(--forest)}
+.prow small{display:block;color:var(--orange);font-weight:900;text-transform:uppercase;font-size:.88rem}
+.pill{background:var(--forest);color:#fff;font-weight:900;border-radius:12px;padding:9px 18px;white-space:nowrap;font-size:1.2rem}
+.g .pill{background:var(--forest)}
+.promo{padding:22px;text-align:center}
+.ribbon{display:inline-block;background:var(--orange);color:#fff;font-family:'Cormorant SC',Georgia,serif;font-weight:700;text-transform:uppercase;font-size:1.6rem;padding:4px 38px;margin-bottom:10px;clip-path:polygon(0 0,100% 0,95% 50%,100% 100%,0 100%,5% 50%)}
+.big{font-size:2.9rem;color:var(--orange);line-height:1}
+.promo p{margin:0 0 6px}
+details{background:var(--paper);border:2px solid var(--line);border-radius:16px;padding:2px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:900;padding:12px 0}
+details p{margin:0 0 14px}
+.branch{display:grid;gap:16px}
+.branch dl{margin:0 0 14px}.branch dt{color:var(--orange);font-weight:900;margin-top:8px}.branch dd{margin:0}
+footer{position:relative;overflow:hidden;background:var(--forest);color:#fff;padding:44px 0 88px;text-align:center}
+footer a{color:#fff}
+footer img{position:absolute;bottom:0;height:100%;width:auto}
+footer .l{left:0}footer .r{right:0}
+.tel{font-family:'Cormorant SC',Georgia,serif;font-weight:700;font-size:clamp(2.2rem,8vw,3.4rem);line-height:1.1;text-decoration:none;display:inline-block}
+.fab{position:fixed;right:max(16px, env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;width:56px;height:56px;border-radius:50%;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.5rem;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+dialog{border:0;border-radius:18px;padding:12px;max-height:calc(100% - 24px);max-width:min(calc(100% - 24px),560px);background:var(--paper);color:var(--ink)}
+dialog img{width:100%;height:auto;display:block;border-radius:12px;margin-bottom:10px}
+.menu{display:inline-flex;align-items:center;gap:8px;margin-left:auto;min-height:44px;min-width:44px;padding:0 16px;background:transparent;border:2px solid var(--forest);color:var(--forest);font:900 1rem Nunito,sans-serif;border-radius:14px;cursor:pointer}
+:root{--t1:#fff3c4;--t2:#d9f2dc;--t3:#ffe3ea;--t4:#dff1fb}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--t1:#2a2a14;--t2:#17301f;--t3:#33202a;--t4:#162a35}}
+h1,h2,h3.d,.brand{font-family:Comfortaa,Nunito,system-ui,sans-serif;text-transform:none;letter-spacing:0;font-weight:700}
+.brand{font-size:1.35rem}
+h2{font-size:clamp(1.55rem,4.6vw,2.7rem);line-height:1.15}
+h2::after{height:7px;width:90px;border-radius:7px;background:linear-gradient(90deg,#ff6b6b,#ffc933,#5cb85c,#4cb8e8)}
+#events h2::before{content:"🎈 "}#prices h2::before{content:"💰 "}#fun h2::before{content:"🎠 "}#birthday h2::before{content:"🎂 "}#rules h2::before{content:"📋 "}#gallery h2::before{content:"🎬 "}#contacts h2::before{content:"📍 "}
+#events{background:var(--t1)}#fun{background:var(--t2)}#birthday{background:var(--t3)}#contacts{background:var(--t4)}
+#events h2{color:#e8590c}#fun h2{color:#1b8a4b}#birthday h2{color:#d6336c}#contacts h2{color:#1c7ed6}
+.g{background:linear-gradient(180deg,#38a14f,#2c7d3d)}
+.g::after{background:radial-gradient(circle at 26px 0,#2c7d3d 26px,transparent 27px) 0 0/52px 26px repeat-x}
+.hero{position:relative}
+.hero h1{font-size:clamp(1.65rem,5.6vw,3.3rem);line-height:1.15;text-shadow:0 3px 0 rgba(0,0,0,.18)}
+.hero .sub{font-size:clamp(1.13rem,3vw,1.4rem)}
+.floaties{display:none;position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.floaties span{position:absolute;font-size:2.4rem;animation:flt 5s ease-in-out infinite}
+.floaties span:nth-child(2n){animation-delay:-2s;animation-duration:6s}
+@keyframes flt{50%{transform:translateY(-14px) rotate(6deg)}}
+.btn{background:#ff7a1a;border:3px solid #c25400;border-radius:999px;box-shadow:0 4px 0 #c25400;padding:12px 28px}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:#ff8d38;transform:translateY(-3px) rotate(-1.5deg)}}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #c25400}
+.btn.sun{background:#ffc933;border-color:#c99400;box-shadow:0 4px 0 #c99400;color:#3b2a00}
+.btn.alt{background:var(--paper);color:var(--forest);border-color:var(--forest);box-shadow:0 4px 0 var(--forest)}
+.g .btn.alt{background:rgba(255,255,255,.18);color:#fff;border-color:#fff;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+nav a:hover{background:#ffe08a;color:#3b2a00}
+.pills span{background:rgba(255,255,255,.2);border:2px solid #fff;font-weight:900}
+.card{border-radius:28px;border:3px solid var(--line);border-top:10px solid var(--c,#ffc933);transition:transform .2s}
+.card:nth-child(4n+1){--c:#ff6b6b}.card:nth-child(4n+2){--c:#ffc933}.card:nth-child(4n+3){--c:#5cb85c}.card:nth-child(4n){--c:#4cb8e8}
+@media (hover:hover) and (pointer:fine){.card:hover{transform:translateY(-4px) rotate(-.6deg)}}
+.tile{border-radius:28px;border:5px solid #fff;box-shadow:0 8px 20px rgba(0,0,0,.18);transform:rotate(var(--r,0deg));transition:transform .25s}
+.tile:nth-child(odd){--r:-.8deg}.tile:nth-child(even){--r:.8deg}
+@media (hover:hover) and (pointer:fine){.tile:hover{transform:rotate(0) scale(1.03);z-index:2}}
+.lab{left:8px;right:auto;max-width:calc(100% - 16px);bottom:8px;padding:5px clamp(8px,2vw,16px);overflow-wrap:anywhere;border-radius:999px;background:#ff7a1a;font-family:Nunito,sans-serif;font-weight:900;font-size:.95rem;text-transform:none;letter-spacing:0;line-height:1.2}
+.tile:nth-child(3n+2) .lab{background:#2b9fd8}.tile:nth-child(3n) .lab{background:#3a9d3a}
+.pbox,.promo{border-radius:28px}
+.pill{background:#ffc933;color:#3b2a00;border-radius:999px}
+.prow b{font-family:Comfortaa,Nunito,sans-serif;text-transform:none;font-size:1.15rem;letter-spacing:0}
+.phead{font-family:Comfortaa,Nunito,sans-serif;text-transform:none;letter-spacing:0;font-size:1.25rem;color:#fff}
+.pbox:nth-child(1) .phead{background:#2b9fd8}.pbox:nth-child(2) .phead{background:#ff7a5c}
+.ribbon{font-family:Comfortaa,Nunito,sans-serif;text-transform:none;font-size:1.3rem;background:#e03131}
+.big{font-family:Comfortaa,Nunito,sans-serif;font-size:2.4rem;color:#e03131}
+footer{background:linear-gradient(#2c7d3d,#1d5a2b)}
+.tel{font-family:Comfortaa,Nunito,sans-serif;font-size:clamp(1.6rem,6vw,2.4rem)}
+.fab{background:#ff7a1a;border-color:#c25400;box-shadow:0 4px 0 #c25400}
+
+@media (prefers-reduced-motion:reduce){.floaties span,.fab{animation:none}.tile,.btn,.card{transition:none}}
+
+:root{--t1:#fff6d6;--t2:#e1f4e4;--t3:#ffe9ee;--t4:#e3f3fb}
+section{padding:clamp(44px,7vw,72px) 0 clamp(56px,8vw,88px)}
+
+.g{background:linear-gradient(180deg,#2f8a43,#25693a)}
+.g::after{background:radial-gradient(circle at 26px 0,#25693a 26px,transparent 27px) 0 0/52px 26px repeat-x}
+.hero{padding:clamp(32px,5vw,48px) 0 clamp(48px,7vw,68px)}
+.btn{background:#e8590c;border-color:#b8430a;box-shadow:0 4px 0 #b8430a;color:#fff}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:#f06a1f}}
+.btn:active{box-shadow:0 1px 0 #b8430a}
+.btn.sun{background:#ffc933;border-color:#c99400;box-shadow:0 4px 0 #c99400;color:#2b2100}
+.fab{background:#e8590c;border-color:#b8430a;box-shadow:0 4px 0 #b8430a}
+.pbox,.promo{background:#fffaf0;color:#1d3022;border:3px solid #eadfc0}
+.prow{border-bottom:2px solid #eadfc0}
+.prow b{color:#1d3022}
+.prow small{color:#b8430a}
+.pill,.g .pill{background:none;color:#000;padding:0;border-radius:0;font-weight:800;font-size:1.35rem}
+.big{color:#000;font-size:2.6rem}
+.promo p{color:#1d3022}
+.floaties span{opacity:.92}
+.big2{display:grid;gap:14px;grid-auto-rows:clamp(210px,42vw,380px);margin-bottom:14px}
+.small7{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.small7 .tile{width:calc(50% - 7px);height:clamp(130px,32vw,185px)}
+header{box-shadow:0 2px 12px rgba(0,0,0,.08)}
+nav a.on{background:#ffe08a;color:#3b2a00}
+.hero h1{text-wrap:balance;max-width:16em;margin-left:auto;margin-right:auto;position:relative;z-index:2}
+.big{font-family:Nunito,system-ui,sans-serif;font-weight:800;font-size:1.35rem;line-height:1.3;letter-spacing:0;color:#000}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}[hidden]{display:none!important}
+.brand{display:inline-flex;align-items:center;min-height:44px}
+.menu-icon{width:17px;height:12px;border-block:2px solid currentColor;position:relative}
+.menu-icon::after{content:"";position:absolute;inset:50% 0 auto;border-top:2px solid currentColor;transform:translateY(-50%)}
+.menu[aria-expanded="true"] .menu-icon{border-color:transparent}
+.menu[aria-expanded="true"] .menu-icon::before,
+.menu[aria-expanded="true"] .menu-icon::after{content:"";position:absolute;inset:50% 0 auto;border-top:2px solid currentColor}
+.menu[aria-expanded="true"] .menu-icon::before{transform:rotate(45deg)}
+.menu[aria-expanded="true"] .menu-icon::after{transform:rotate(-45deg)}
+.header-call{display:none}
+.branch a,.tel{display:inline-flex;align-items:center;min-height:44px}
+.btn,summary{min-height:44px}
+.btn{text-align:center;max-width:100%;overflow-wrap:anywhere}
+dialog::backdrop{background:rgba(15,35,23,.65)}
+dialog .btn{position:sticky;bottom:0}
+footer img{opacity:.55;max-width:42%;object-fit:cover}
+footer .l{object-position:left}footer .r{object-position:right}
+#contacts h2,#prices h2,#events h2,#fun h2,#rules h2,.card h3{overflow-wrap:anywhere}
+@media (width < 56rem){
+  .bar{flex-wrap:wrap}
+  nav{width:100%;padding-bottom:10px}
+  .bar:has(.menu:not([hidden])) nav{position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:2px solid var(--line);padding:10px max(14px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));max-height:calc(100dvh - 64px - env(safe-area-inset-top));overflow:auto;overscroll-behavior:contain}
+  nav a{white-space:normal}
+}
+@media (min-width:40rem){
+  .wrap{padding-inline:20px}
+  .pl,.branch,.big2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mosaic{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .mosaic .tile:first-child{grid-row:span 2}
+  .small7 .tile{width:calc(25% - 10.5px)}
+}
+@media (min-width:56rem){
+  .menu{display:none}
+  nav{flex-direction:row;margin-left:auto}
+  .header-call{display:inline-block;white-space:nowrap}
+  .floaties{display:block}
+  .lab{left:12px;bottom:12px}
+  footer{padding-bottom:44px}
+  footer img{opacity:1;max-width:none}
+}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="t1" viewBox="0 0 100 160"><path d="M44 150L46 80H56L58 150Z" fill="#7a5238" stroke="#4a3020" stroke-width="3" stroke-linejoin="round"/><g stroke="#245a2b" stroke-width="3"><circle cx="50" cy="48" r="32" fill="#4f9a47"/><circle cx="28" cy="72" r="26" fill="#5aa84c"/><circle cx="72" cy="72" r="26" fill="#468f42"/></g><circle cx="40" cy="38" r="9" fill="#8bd070" opacity=".7"/></symbol>
+<symbol id="t2" viewBox="0 0 100 160"><rect x="44" y="120" width="12" height="36" rx="3" fill="#7a5238" stroke="#4a3020" stroke-width="3"/><g stroke="#245a2b" stroke-width="3" stroke-linejoin="round"><path d="M50 8L84 56H16Z" fill="#3f8f4a"/><path d="M50 36L90 92H10Z" fill="#4a9d50"/><path d="M50 66L96 128H4Z" fill="#368543"/></g></symbol>
+</defs></svg>
+<header><div class="wrap bar"><a class="brand" href="#top">Лес чудес</a>
+<button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" hidden><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Меню</span></button>
+<nav id="nav" aria-label="Меню"><a href="#events">Праздники</a><a href="#prices">Цены</a><a href="#fun">Развлечения</a><a href="#rules">Правила</a><a href="#contacts">Адреса</a></nav>
+<a class="btn sm header-call" href="#contacts">Позвонить</a></div></header>
+
+<main id="top">
+<div class="banwrap"><img src="banner.webp" alt="Логотип «Лес чудес» на фоне сказочного леса" width="1450" height="413" decoding="async" fetchpriority="high" srcset="banner-640.webp 640w, banner-960.webp 960w, banner.webp 1450w" sizes="clamp(667px, 105vw, 860px)"></div>
+<div class="g hero"><div class="floaties" aria-hidden="true"><span style="left:3%;top:62%">🍄</span><span style="left:91%;top:58%">🎈</span><span style="left:7%;top:84%">🐿️</span><span style="left:87%;top:82%">🦊</span><span style="left:2%;top:28%">🍃</span><span style="left:94%;top:26%">🦋</span></div>
+<div class="wrap">
+<h1>Детская игровая комната в Тюмени</h1>
+<p class="sub">Для детей от 0 до 10 лет</p>
+<div class="cta"><a class="btn alt" href="#prices">Цены</a></div>
+<div class="pills"><span>С 10:00 до 22:00</span><span>ТЦ «Сити Молл»</span><span>ТЦ «Кристалл»</span></div>
+</div></div>
+
+<section id="events"><div class="wrap">
+<h2>Аниматоры и праздники</h2>
+<div class="mosaic" id="evtTiles"><div class="tile"><img style="object-position:60% 40%" src="animators.webp" alt="Аниматоры" width="1400" height="1048" decoding="async" loading="lazy"><span class="lab">Аниматоры</span></div><div class="tile"><img style="object-position:50% 22%" src="programs.webp" alt="Праздничные программы" width="1400" height="1077" decoding="async" loading="lazy"><span class="lab">Праздничные программы</span></div><div class="tile"><img style="object-position:50% 30%" src="new-year.webp" alt="Новый год и Дед Мороз" width="1250" height="1250" decoding="async" loading="lazy"><span class="lab">Новый год и Дед Мороз</span></div><div class="tile"><img style="object-position:50% 40%" src="events.webp" alt="Мероприятия" width="1400" height="1026" decoding="async" loading="lazy"><span class="lab">Мероприятия</span></div></div>
+</div></section>
+
+<section id="prices" class="g"><div class="wrap">
+<h2>Прайс-лист</h2>
+<div class="pl" id="priceList"><div class="pbox"><div class="phead">Будни</div><div class="prow"><div><b>Солнечное утро</b><small>10:00–11:30</small></div><span class="pill">950 руб.</span></div><div class="prow"><div><b>2 часа</b></div><span class="pill">1350 руб.</span></div><div class="prow"><div><b>Безлимит</b></div><span class="pill">1550 руб.</span></div><div class="prow"><div><b>Продление</b></div><span class="pill">400 руб.</span></div></div><div class="pbox"><div class="phead">Выходные</div><div class="prow"><div><b>Безлимит</b></div><span class="pill">1650 руб.</span></div><div class="prow"><div><b>2 часа</b></div><span class="pill">1450 руб.</span></div></div><div class="pbox"><div class="prow"><div><b>Особые дети</b><small>скидка 30%, +1 сопровождающий бесплатно</small></div></div><div class="prow"><div><b>Именинник</b><small>скидка 20%</small></div></div><div class="prow"><div><b>Второй родитель в сопровождении (по будням)</b></div><span class="pill">500 руб.</span></div></div><div class="promo"><span class="ribbon">Акция!</span><p>с 20:30 до 22:00</p><div class="big">850 руб.</div></div></div>
+<p style="margin:22px 0 0"><button class="btn sun" id="openPrice" type="button" aria-haspopup="dialog" aria-controls="pd">Открыть афишу с ценами</button></p>
+</div></section>
+
+
+<section id="fun" class="sand"><div class="wrap">
+<h2>Развлечения</h2>
+<div class="big2" id="funBig"><div class="tile"><img style="object-position:50% 70%" src="maze.webp" alt="Лабиринт" width="900" height="1200" decoding="async" loading="lazy"><span class="lab">Лабиринт</span></div><div class="tile"><img style="object-position:50% 85%" src="ninja.webp" alt="Ниндзя-парк" width="900" height="1200" decoding="async" loading="lazy"><span class="lab">Ниндзя-парк</span></div></div>
+<div class="small7" id="funSmall" style="margin-bottom:18px"><div class="tile"><img style="object-position:50% 50%" src="trampoline.webp" alt="Батут" width="800" height="600" decoding="async" loading="lazy"><span class="lab">Батут</span></div><div class="tile"><img style="object-position:50% 72%" src="air-hockey.webp" alt="Аэрохоккей" width="900" height="1200" decoding="async" loading="lazy"><span class="lab">Аэрохоккей</span></div><div class="tile"><img style="object-position:50% 90%" src="sandbox.webp" alt="Песочница" width="900" height="1200" decoding="async" loading="lazy"><span class="lab">Песочница</span></div><div class="tile"><img style="object-position:50% 58%" src="playhouse.webp" alt="Игровой домик" width="600" height="800" decoding="async" loading="lazy"><span class="lab">Игровой домик</span></div><div class="tile"><img style="object-position:50% 55%" src="slide.webp" alt="Горка и сухой бассейн" width="600" height="800" decoding="async" loading="lazy"><span class="lab">Горка и сухой бассейн</span></div><div class="tile"><img style="object-position:50% 60%" src="sandbox-2.webp" alt="Песочница" width="900" height="1200" decoding="async" loading="lazy"><span class="lab">Песочница</span></div><div class="tile"><img style="object-position:50% 72%" src="projection-slide.webp" alt="Горка с проекцией" width="900" height="1200" decoding="async" loading="lazy"><span class="lab">Горка с проекцией</span></div></div>
+<div class="grid" id="zoneCards"><div class="card"><h3>Малышам от 0 до 3 лет</h3></div><div class="card"><h3>Дошкольникам 4–6 лет</h3></div><div class="card"><h3>Школьникам 7–10 лет</h3></div></div>
+</div></section>
+
+<section id="rules"><div class="wrap">
+<h2>Правила и вопросы</h2>
+<div class="grid" id="ruleCards" style="margin-bottom:24px"><div class="card"><h3>Правила посещения</h3><p>В ТЦ «Сити Молл» дети могут посещать центр без сопровождения родителя с 5 лет. В ТЦ «Кристалл» — с 4 лет.</p></div><div class="card"><h3>Правила поведения</h3><p>Уточняйте у администратора.</p></div></div>
+<div id="faq"><details><summary>Для какого возраста центр?</summary><p>Для детей от 0 до 10 лет.</p></details>
+<details><summary>Во сколько вы работаете?</summary><p>С 10:00 до 22:00.</p></details>
+<details><summary>Можно ли прийти без записи?</summary><p>Да, у нас свободное посещение.</p></details>
+<details><summary>Есть ли скидки?</summary><p>Особым детям скидка 30% и один сопровождающий бесплатно. Имениннику скидка 20%. С 20:30 до 22:00 акция: 850 руб.</p></details>
+</div>
+</div></section>
+
+
+<section id="contacts"><div class="wrap">
+<h2>Наши адреса</h2>
+<div class="branch" id="branches"><article class="card"><h3 class="d" style="font-size:1.8rem;margin:0 0 10px">ТЦ «Сити Молл»</h3><div class="tile" style="aspect-ratio:4/3;margin-bottom:14px"><img src="entrance-city.webp" alt="Вход в центр «Лес чудес», ТЦ «Сити Молл»" width="1000" height="750" decoding="async" loading="lazy"></div><dl><dt>Адрес</dt><dd>Тюмень, ТЦ «Сити Молл», 2 этаж</dd><dt>Без сопровождения родителя</dt><dd>С 5 лет</dd><dt>Телефон</dt><dd><a href="tel:+79323247079">8 932 324-70-79</a></dd><dt>Работаем</dt><dd>с 10:00 до 22:00</dd></dl><a class="btn alt sm" href="https://yandex.ru/maps/?text=%D0%9B%D0%B5%D1%81%20%D1%87%D1%83%D0%B4%D0%B5%D1%81%20%D0%A2%D1%8E%D0%BC%D0%B5%D0%BD%D1%8C%20%D0%A2%D0%B8%D0%BC%D0%BE%D1%84%D0%B5%D1%8F%20%D0%A7%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B0%2060" target="_blank" rel="noopener">Открыть на Яндекс.Картах</a></article>
+<article class="card"><h3 class="d" style="font-size:1.8rem;margin:0 0 10px">ТЦ «Кристалл»</h3><div class="tile" style="aspect-ratio:4/3;margin-bottom:14px"><img src="entrance-kristall.webp" alt="Вход в центр «Лес чудес», ТЦ «Кристалл»" width="1000" height="750" decoding="async" loading="lazy"></div><dl><dt>Адрес</dt><dd>Тюмень, ТЦ «Кристалл», 1 этаж</dd><dt>Без сопровождения родителя</dt><dd>С 4 лет</dd><dt>Телефон</dt><dd><a href="tel:+79829481160">8 982 948-11-60</a></dd><dt>Работаем</dt><dd>с 10:00 до 22:00</dd></dl><a class="btn alt sm" href="https://yandex.ru/maps/org/les_chudes/1765764188/" target="_blank" rel="noopener">Открыть на Яндекс.Картах</a></article>
+</div>
+</div></section>
+</main>
+
+<footer><img class="l" src="footer-left.webp" alt="" width="170" height="205" decoding="async" loading="lazy"><img class="r" src="footer-right.webp" alt="" width="171" height="205" decoding="async" loading="lazy">
+<div class="wrap"><a class="tel" href="tel:+79323247079">8 932 324-70-79</a><br>ТЦ «Сити Молл»<br><a class="tel" href="tel:+79829481160">8 982 948-11-60</a><br>ТЦ «Кристалл»<br>Лес чудес, Тюмень. С 10:00 до 22:00</div></footer>
+<a class="fab" href="#contacts" aria-label="Позвонить">📞</a>
+<dialog id="pd" aria-label="Афиша с ценами"><img src="price-poster.webp" alt="Афиша с ценами «Лес чудес»" width="960" height="1280" decoding="async" loading="lazy"><button class="btn" id="closePrice" type="button" autofocus>Закрыть</button></dialog>
+
+<script>
+const menu = document.getElementById('menuBtn');
+const nav = document.getElementById('nav');
+const menuLabel = menu.querySelector('.menu-label');
+const desktop = matchMedia('(min-width: 56rem)');
+
+function setMenu(open) {
+  nav.hidden = !desktop.matches && !open;
+  menu.setAttribute('aria-expanded', String(open));
+  menuLabel.textContent = open ? 'Закрыть' : 'Меню';
+}
+
+menu.hidden = false;
+setMenu(false);
+desktop.addEventListener('change', () => setMenu(false));
+menu.addEventListener('click', () => setMenu(nav.hidden));
+nav.addEventListener('click', event => {
+  const link = event.target.closest('a');
+  if (!link || desktop.matches) return;
+  setMenu(false);
+  const target = document.getElementById(link.hash.slice(1));
+  target.tabIndex = -1;
+  target.focus({preventScroll: true});
+});
+document.addEventListener('click', event => {
+  if (menu.getAttribute('aria-expanded') === 'true' && !event.target.closest('header')) setMenu(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+    setMenu(false);
+    menu.focus();
+  }
+});
+
+const poster = document.getElementById('pd');
+document.getElementById('openPrice').addEventListener('click', () => poster.showModal());
+document.getElementById('closePrice').addEventListener('click', () => poster.close());
+
+const links = Array.from(nav.querySelectorAll('a'));
+const observer = new IntersectionObserver(entries => {
+  for (const entry of entries) {
+    if (!entry.isIntersecting) continue;
+    for (const link of links) {
+      const current = link.hash === '#' + entry.target.id;
+      link.classList.toggle('on', current);
+      if (current) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+}, {rootMargin:'-40% 0px -55% 0px'});
+for (const link of links) observer.observe(document.getElementById(link.hash.slice(1)));
+</script>
+</body>
+</html>
