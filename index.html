@@ -200,6 +200,13 @@ footer .l{object-position:left}footer .r{object-position:right}
   footer img{opacity:1;max-width:none}
 }
 
+#afisha{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,48px);margin:0 0 24px;padding:clamp(14px,3vw,28px);background:#fff;border:1px solid var(--line);border-radius:20px}
+#afisha h3{margin:0 0 12px;color:var(--deep);font-size:clamp(23px,3vw,34px);line-height:1.15}
+#afisha p{margin:0 0 12px}
+#afisha a{order:-1;display:block;width:100%;max-width:320px;margin-inline:auto;border-radius:12px}
+#afisha a:focus-visible{outline:3px solid var(--forest);outline-offset:4px}
+#afisha img{display:block;width:100%;height:auto;border-radius:inherit}
+@media(max-width:600px){#afisha{grid-template-columns:minmax(0,1fr)}#afisha a{order:0}}
 </style>
 </head>
 <body>
@@ -224,6 +231,17 @@ footer .l{object-position:left}footer .r{object-position:right}
 
 <section id="events"><div class="wrap">
 <h2>Аниматоры и праздники</h2>
+<section id="afisha" aria-labelledby="afisha-title">
+  <div>
+    <h3 id="afisha-title">Новогодние мероприятия</h3>
+    <p><strong>2 и 3 января</strong> — Дед Мороз</p>
+    <p><strong>6 и 7 января</strong> — Волшебный гном</p>
+    <p>Все программы проходят с 17:00 до 18:00.</p>
+  </div>
+  <a href="afisha-yanuarya.jpeg" aria-label="Открыть новогоднюю афишу в полном размере">
+    <img src="afisha-yanuarya.jpeg" alt="Новогодняя афиша «Лес чудес» с Дедом Морозом и волшебным гномом" width="853" height="1280" loading="lazy" decoding="async">
+  </a>
+</section>
 <div class="mosaic" id="evtTiles"><div class="tile"><img style="object-position:60% 40%" src="animators.webp" alt="Аниматоры" width="1400" height="1048" decoding="async" loading="lazy"><span class="lab">Аниматоры</span></div><div class="tile"><img style="object-position:50% 22%" src="programs.webp" alt="Праздничные программы" width="1400" height="1077" decoding="async" loading="lazy"><span class="lab">Праздничные программы</span></div><div class="tile"><img style="object-position:50% 30%" src="new-year.webp" alt="Новый год и Дед Мороз" width="1250" height="1250" decoding="async" loading="lazy"><span class="lab">Новый год и Дед Мороз</span></div><div class="tile"><img style="object-position:50% 40%" src="events.webp" alt="Мероприятия" width="1400" height="1026" decoding="async" loading="lazy"><span class="lab">Мероприятия</span></div></div>
 </div></section>
 
